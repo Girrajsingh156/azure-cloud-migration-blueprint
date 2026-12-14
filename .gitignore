@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/
+reports/*.json
+reports/*.md
+.DS_Store
+.env

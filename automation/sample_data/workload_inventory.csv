@@ -1,0 +1,7 @@
+app_id,app_name,tier,os_type,cpu_cores,memory_gb,storage_gb,cloud_ready,eol_os,dependencies
+APP-001,CustomerPortal,Tier-1,Linux,8,32,500,Yes,No,APP-002;DB-001
+APP-002,AuthGateway,Tier-1,Linux,4,16,200,Yes,No,KV-001
+DB-001,CoreOrdersDB,Tier-1,SQLServer,16,64,2000,Yes,No,
+APP-003,InternalBilling,Tier-2,Windows,4,16,400,Partial,No,DB-002
+DB-002,BillingDB,Tier-2,SQLServer,8,32,800,Yes,No,
+APP-004,LegacyReportTool,Tier-3,Windows,2,8,150,No,Yes,
